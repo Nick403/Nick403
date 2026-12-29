@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Nick403"><img src="https://img.shields.io/badge/Moldova-006C35?style=for-the-badge&logo=googlemaps&logoColor=white" /></a>
+  <a href="https://github.com/Nick403"><img src="https://img.shields.io/badge/Romania-006C35?style=for-the-badge&logo=googlemaps&logoColor=white" /></a>
   <img src="https://img.shields.io/badge/Open_to_collaborate-14A44D?style=for-the-badge&logo=github&logoColor=white" />
   <img src="https://komarev.com/ghpvc/?username=Nick403&style=for-the-badge&color=FF6EC7&label=VISITORS" />
 </p>
